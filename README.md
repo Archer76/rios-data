@@ -1,6 +1,6 @@
-# R.I.O.S. 数据包 data-v0.1.0
+# R.I.O.S. 数据包 data-v80.2.0
 
-快照时刻：2026-09-28T00:10:20
+快照时刻：2026-12-14T21:56:01
 
 这个仓只放**数据**，不放程序。程序在
 [Rhodes-Island-Operation-Simulation-Service](https://github.com/Archer76/Rhodes-Island-Operation-Simulation-Service)。
